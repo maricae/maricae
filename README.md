@@ -1,12 +1,12 @@
 # Olá, me chamo Mariana! 👩🏻‍💻
 
-Sou Cientista de Dados com foco em modelagem preditiva, análise estatística e tomada de decisão orientada por dados.
+Sou Cientista de Dados com experiência em desenvolvimento de soluções orientadas por dados, modelagem preditiva, Machine Learning e engenharia de dados.
 
-Atualmente trabalho com CRM e Customer Analytics, analisando comportamento de compra, jornada do cliente e desenvolvendo modelos como churn, classificação de risco e segmentações comportamentais. Meu foco é transformar dados em decisões práticas, conectando métricas técnicas com impacto real no negócio.
+Tenho experiência em diferentes etapas do ciclo de dados, desde a exploração e estruturação de bases até o desenvolvimento, validação e implementação de modelos e pipelines. Meu trabalho envolve transformar problemas complexos em soluções analíticas, conectando conhecimento técnico, pensamento quantitativo e visão de negócio.
 
-Tenho formação em Ciências Econômicas (UFJF) e MBA em Data Science & Analytics (USP), o que fortaleceu minha base em estatística, econometria e métodos quantitativos, algo que aplico diariamente na construção e validação de modelos.
+Sou bacharel em Ciências Econômicas pela UFJF e possuo MBA em Data Science e Analytics pela USP/Esalq. Minha formação fortaleceu minha base em estatística, econometria e métodos quantitativos, complementando minha atuação prática em tecnologia e ciência de dados.
 
-Tenho experiência em todo o ciclo analítico: exploração de dados, engenharia de features, modelagem, avaliação de desempenho e aplicação prática dos resultados. Me interesso especialmente por problemas que envolvem métricas de negócio, definição de trade-offs e análise de impacto.
+Tenho interesse em Machine Learning, Inteligência Artificial, engenharia de dados e desenvolvimento de produtos orientados por dados. Neste espaço, compartilho projetos, experimentos e estudos que refletem minha trajetória e interesses técnicos.
 
 ##
 
